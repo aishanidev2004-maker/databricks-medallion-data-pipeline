@@ -70,7 +70,3 @@ Before execution, configure the storage paths and catalog details for your Datab
 - Delta Lake storage
 - Data quality checks
 - Aggregations for analytics
-
-## Notes
-
-The scripts use workspace-specific placeholder paths that must be configured before running. The pipeline currently uses batch ingestion; Auto Loader and automated Lakeflow orchestration are not configured in this implementation.
