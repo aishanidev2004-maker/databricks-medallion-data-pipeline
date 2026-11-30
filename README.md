@@ -60,7 +60,7 @@ Run the Python scripts in the following order:
 2. `02_silver_transformation.py`
 3. `03_gold_aggregation.py`
 
-Before execution, configure the storage paths and catalog details for your Databricks workspace.
+Before execution, configure the storage paths and catalog details for the Databricks workspace.
 
 ## What This Project Covers
 
