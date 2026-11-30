@@ -1,0 +1,4 @@
+{"order_id": 1001, "customer_id": 501, "order_date": "2026-01-10", "amount": 125.50, "status": "completed"}
+{"order_id": 1002, "customer_id": 502, "order_date": "2026-01-11", "amount": 89.00, "status": "pending"}
+{"order_id": 1003, "customer_id": 501, "order_date": "2026-01-12", "amount": 210.75, "status": "completed"}
+{"order_id": 1004, "customer_id": 503, "order_date": "2026-01-13", "amount": -5.00, "status": "cancelled"}
