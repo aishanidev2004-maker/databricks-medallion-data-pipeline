@@ -13,7 +13,6 @@ The pipeline starts with raw order data, applies data cleaning and validation, a
 - PySpark
 - Delta Lake
 - SQL
-- Unity Catalog (storage configuration)
 
 ## Project Architecture
 
